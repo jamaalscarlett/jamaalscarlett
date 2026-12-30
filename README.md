@@ -67,8 +67,8 @@ I work across the entire software development lifecycle, from architecture and i
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=jamaalscarlett&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jamaalscarlett&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+  <img width="48%" src="https://github-stats-extended.vercel.app/api?username=jamaalscarlett&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
+  <img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jamaalscarlett&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -76,14 +76,6 @@ I work across the entire software development lifecycle, from architecture and i
 </p>
 
 ## 🚀 Projects & Contributions
-
-### [python-amazon-device-messaging](https://github.com/jamaalscarlett/python-amazon-device-messaging)
-
-A Python library for delivering push notifications to Amazon Kindle Fire devices through Amazon Device Messaging (ADM).
-
-**Technologies:** Python, AWS, Push Notifications
-
----
 
 ### [async-hvac](https://github.com/jamaalscarlett/async-hvac)
 
@@ -98,6 +90,14 @@ An asynchronous Python client for HashiCorp Vault, leveraging asyncio for non-bl
 A Django-based library for delivering push notifications to mobile devices through platform-specific messaging services.
 
 **Technologies:** Python, Django, Push Notifications
+
+---
+
+### [python-amazon-device-messaging](https://github.com/jamaalscarlett/python-amazon-device-messaging)
+
+A Python library for delivering push notifications to Amazon Kindle Fire devices through Amazon Device Messaging (ADM).
+
+**Technologies:** Python, AWS, Push Notifications
 
 ## 🌱 Areas of Interest
 
